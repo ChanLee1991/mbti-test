@@ -1,0 +1,144 @@
+:root {
+  /* ===== 色彩系统 (QQ Music Design Token — 默认白主题) ===== */
+
+  /* 背景层 */
+  --color-canvas: #ffffff;               /* Mask — 模块/卡片背景 */
+  --color-canvas-parchment: #F1F4F7;     /* Background — 页面底色 Gray.200 */
+  --color-surface-pearl: #fafafc;
+
+  /* 品牌色 */
+  --color-primary: #00EB81;              /* Button-Highlight — 按钮填充 Green.500 */
+  --color-primary-focus: #00CC70;        /* Highlight — 文字高亮 Green.800 */
+  --color-primary-on-dark: #00F285;      /* Green.400（暗色按钮高亮） */
+
+  /* 文字层级 */
+  --color-ink: #000000;                  /* Text-500 主文字 */
+  --color-body: #000000;                 /* Text-500 正文 */
+  --color-body-muted: rgba(0,0,0,0.50);  /* Text-300 中等文字 */
+  --color-body-muted-light: rgba(0,0,0,0.20); /* Text-200 引导文字 */
+
+  /* 线/分割/描边 */
+  --color-hairline: rgba(0,0,0,0.05);    /* Divider 分割线 */
+  --color-divider-soft: #E6E9EB;         /* Button-Mask — 标签/Chip 背景 Gray.500 */
+
+  /* 固定色 */
+  --color-success: #00CC70;              /* Highlight 同义 */
+
+  /* ===== 字体 ===== */
+  --font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif;
+
+  /* ===== 字号 (QQ Music Scale — 严格遵循) ===== */
+  --font-size-hero: 24px;       /* 近 H1 (26pt)，移动端微调 */
+  --font-size-display: 18px;    /* H2 二级标题 — 题目文字 */
+  --font-size-headline: 17px;   /* Headline / H3 */
+  --font-size-title: 17px;      /* Headline / H3 */
+  --font-size-body: 15px;       /* Body1 */
+  --font-size-caption: 13px;    /* Call Out1 */
+  --font-size-small: 12px;      /* Call Out2 / Caption1 */
+  --font-size-tiny: 11px;       /* Caption2 */
+
+  /* ===== 字重 ===== */
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --font-weight-light: 300;
+
+  /* ===== 间距 (QQ Music Scale.Common — 4px 基准) ===== */
+  --space-xxs: 4px;             /* Common.100 */
+  --space-xs: 8px;              /* Common.200 */
+  --space-sm: 12px;             /* Common.300 */
+  --space-md: 16px;             /* Common.400 */
+  --space-lg: 20px;             /* Common.500 — 页面左右边距 / 卡片内边距 */
+  --space-xl: 32px;             /* Common.800 */
+  --space-xxl: 40px;            /* Common.1000 */
+  --space-section: 48px;        /* Common.1100 */
+
+  /* ===== 圆角 (QQ Music Corner 系统) ===== */
+  --radius-sm: 6px;             /* Corner.6 — 标签/Chip */
+  --radius-md: 12px;            /* 小容器.Default — 封面/图片 */
+  --radius-lg: 20px;            /* 大容器.Default — 卡片 */
+  --radius-pill: 1000px;        /* Corner.Round — 胶囊/圆形 */
+  --radius-full: 50%;
+
+  /* ===== 阴影 (QQ Music 极简) ===== */
+  --shadow-card: 0 0 24px rgba(0, 0, 0, 0.12);
+  --shadow-elevated: 0 0 24px rgba(0, 0, 0, 0.12);
+  --shadow-button: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.47;
+  color: var(--color-body);
+  background-color: var(--color-canvas-parchment);
+  min-height: 100dvh;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 移动端 375×812 + 宽屏居中 390px (QQ Music 基准) */
+@media (min-width: 430px) {
+  #root {
+    max-width: 430px;
+    margin: 0 auto;
+    border-left: 1px solid var(--color-hairline);
+    border-right: 1px solid var(--color-hairline);
+    min-height: 100dvh;
+  }
+}
+
+a {
+  color: var(--color-primary-focus);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 滚动条美化 (Webkit) */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.10);
+  border-radius: 2px;
+}

@@ -1,0 +1,115 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-lg);
+  min-height: 100dvh;
+  background-color: var(--color-canvas-parchment);
+}
+
+/* 分享卡片 */
+.shareCard {
+  background-color: var(--color-canvas);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xxl) var(--space-lg);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.cardLabel {
+  font-size: var(--font-size-small);
+  color: var(--color-body-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--space-lg);
+}
+
+.charImg {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  display: block;
+  margin: 0 auto var(--space-lg);
+}
+
+.cardType {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 8px 20px;
+  background-color: var(--color-primary);
+  color: var(--color-ink);
+  font-size: var(--font-size-headline);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 2px;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-md);
+}
+
+.cardName {
+  font-size: var(--font-size-hero);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-ink);
+  line-height: 1.2;
+  letter-spacing: -0.28px;
+  margin-bottom: var(--space-sm);
+}
+
+.cardTagline {
+  font-size: var(--font-size-body);
+  color: var(--color-primary-focus);
+  line-height: 1.47;
+  font-style: italic;
+  margin-bottom: var(--space-lg);
+}
+
+.cardDivider {
+  width: 40px;
+  height: 3px;
+  background-color: var(--color-primary-focus);
+  border-radius: 2px;
+  margin: 0 auto var(--space-lg);
+}
+
+.cardDesc {
+  font-size: var(--font-size-body);
+  color: var(--color-body);
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: var(--space-lg);
+}
+
+.cardFooter {
+  font-size: var(--font-size-small);
+  color: var(--color-body-muted);
+  margin-top: var(--space-lg);
+}
+
+/* 操作按钮 */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: auto;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: 12px 28px;
+  background-color: var(--color-primary);
+  color: var(--color-ink);
+  font-size: var(--font-size-title);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-pill);
+}
+
+.saveHint {
+  text-align: center;
+  font-size: var(--font-size-caption);
+  color: var(--color-body-muted);
+  line-height: 1.4;
+}
